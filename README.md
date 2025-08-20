@@ -1,2 +1,0 @@
-# TDS_GA7_Q2
-TDS_GA7_Q2
